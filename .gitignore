@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.env
+
+# Audio and generated datasets
+*.mp3
+data_train/
+data_test/
+spectrograms/
+spectogrammes/
+*_extraits/
+
+# Trained models
+*.pt
+*.pth
+
+# Temporary files
+*.tmp
+*.log
